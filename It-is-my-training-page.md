@@ -1,1 +1,1 @@
-You can watch my page here https://rodcowartt.github.io/
+You can watch my page here [Training page](https://rodcowartt.github.io/)
